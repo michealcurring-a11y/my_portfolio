@@ -139,8 +139,8 @@ const Navbar = () => {
     <Nav>
       <NavbarContainer>
         <NavLogo to="/">
-          <ColorText>&lt;</ColorText>Rishav
-          <div style={{ color: theme.primary }}>/</div>Chanda
+          <ColorText>&lt;</ColorText>Anthony
+          <div style={{ color: theme.primary }}>/</div>Pedroza
           <ColorText>&gt;</ColorText>
         </NavLogo>
 

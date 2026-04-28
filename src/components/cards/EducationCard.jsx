@@ -101,7 +101,7 @@ const EducationCard = ({ education }) => {
       date={education.date}
     >
       <Top>
-        <Image src={education.img} />
+        {/* <Image src={education.img} /> */}
         <Body>
           <Name>{education.school}</Name>
           <Degree>{education.degree}</Degree>
@@ -109,7 +109,7 @@ const EducationCard = ({ education }) => {
         </Body>
       </Top>
       <Grade>
-        <b>Grade :</b>
+        {/* <b>Grade :</b> */}
         {education.grade}
       </Grade>
       <Description>
